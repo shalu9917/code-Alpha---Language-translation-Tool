@@ -21,4 +21,9 @@ View your app in AI Studio: https://ai.studio/apps/cb0232a6-61d0-4249-8cca-932b0
 ## 📸 Screenshots
 
 ### Home Page
-![Home Page](screenshots/Screenshot.png)
+![Home Page](<Screenshot 2026-08-07 162227.png>)
+![working page](<Screenshot 2026-08-07 162247.png>)
+![home page 
+](<Screenshot 2026-08-07 162227.png>)
+
+
