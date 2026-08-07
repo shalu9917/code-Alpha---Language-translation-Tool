@@ -1,21 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-    <meta name="theme-color" content="#4a6cf7" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="description" content="Cross-Platform AI Language Translation Tool with Text-to-Speech, Speech Input, and Instant Multi-Language Translation for Windows and Android." />
-    <title>AI Language Translation Tool - Cross-Platform Web App</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-indigo-500 selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Language Translation Tool</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f0f2f5;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      margin:0;
+    }
+    .container{
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      width:350px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+    h2{
+      text-align:center;
+      color:#333;
+    }
+    textarea, select, button{
+      width:100%;
+      margin-top:12px;
+      padding:10px;
+      border-radius:6px;
+      border:1px solid #ccc;
+      font-size:14px;
+    }
+    button{
+      background:#2563eb;
+      color:white;
+      border:none;
+      cursor:pointer;
+    }
+    button:hover{
+      background:#1d4ed8;
+    }
+    #output{
+      margin-top:15px;
+      padding:10px;
+      background:#f3f4f6;
+      border-radius:6px;
+      min-height:40px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>AI Language Translation Tool</h2>
+
+  <textarea id="inputText" rows="4" placeholder="Enter text here..."></textarea>
+
+  <select id="language">
+    <option value="hindi">Hindi</option>
+    <option value="english">English</option>
+    <option value="french">French</option>
+  </select>
+
+  <button onclick="translateText()">Translate</button>
+
+  <div id="output">Translation will appear here...</div>
+</div>
+
+<script>
+function translateText(){
+  const text = document.getElementById("inputText").value;
+  const lang = document.getElementById("language").value;
+
+  let translated = "";
+
+  if(lang === "hindi"){
+    translated = "अनुवाद: " + text;
+  }else if(lang === "french"){
+    translated = "Traduction: " + text;
+  }else{
+    translated = "Translation: " + text;
+  }
+
+  document.getElementById("output").innerText = translated;
+}
+</script>
+
+</body>
 </html>
 
