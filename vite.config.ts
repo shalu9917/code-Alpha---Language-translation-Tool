@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: "/code-Alpha---Language-translation-Tool/",
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
